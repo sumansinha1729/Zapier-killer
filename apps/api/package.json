@@ -1,0 +1,30 @@
+{
+  "name": "@zk/api",
+  "private": true,
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "node --experimental-vm-modules ../../node_modules/jest/bin/jest.js --config ./jest.config.js",
+    "migrate": "node src/migrate.js up",
+    "migrate:reset": "node src/migrate.js reset",
+    "worker": "node --watch src/worker.js"
+  },
+  "dependencies": {
+    "bullmq": "*",
+    "cors": "*",
+    "dotenv": "*",
+    "express": "*",
+    "ioredis": "*",
+    "mysql2": "*",
+    "pino": "*",
+    "bcryptjs": "*",
+    "jsonwebtoken": "*",
+    "uuid": "*"
+  },
+  "devDependencies": {
+    "jest": "*",
+    "supertest": "*"
+  }
+}
